@@ -1,0 +1,5 @@
+{
+  "name": "Eeshanya's Synchrony Apartment Quote Generator",
+  "description": "A web application to generate accurate, single-page PDF quotations for apartments in Eeshanya's Synchrony project, with detailed financial calculations and payment schedules.",
+  "requestFramePermissions": []
+}
